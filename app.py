@@ -13,7 +13,7 @@ def index():
         gasolina = float(request.form.get('gasolina','').replace(',','.'))
         etanol = float(request.form.get('etanol','').replace(',','.'))
         result = 'Etanol' if etanol <= gasolina * 0.75 else 'Gasolina'
-        message = f'Melhor abasatecer com {result}.'
+        message = f'Melhor abastecer com {result}.'
 
     return render_template('index.html', message=message)
 
